@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475186924076",
+    "project_id": "chatbook-gms",
+    "storage_bucket": "chatbook-gms.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475186924076:android:8c6e2abd52a1f6e57a1f89",
+        "android_client_info": {
+          "package_name": "com.gms.chatbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPxBsYBR-5LGmveMFoNsCr6uJGsICaHxM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
